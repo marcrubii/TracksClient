@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tracks Client</string>
+    <string name="add_track">Añadir canción</string>
+    <string name="loading">Cargando…</string>
+    <string name="retry">Reintentar</string>
+    <string name="no_tracks">No hay canciones</string>
+    <string name="title">Título</string>
+    <string name="singer">Cantante</string>
+    <string name="save">Guardar</string>
+    <string name="delete">Eliminar</string>
+    <string name="new_track">Nueva canción</string>
+    <string name="edit_track">Editar canción</string>
+    <string name="error_connection">No se puede conectar con el servidor. ¿Está arrancado el backend?</string>
+    <string name="error_server">El servidor ha respondido con un error (código %1$d)</string>
+    <string name="error_empty_fields">Rellena el título y el cantante</string>
+    <string name="track_saved">Canción guardada</string>
+    <string name="track_deleted">Canción eliminada</string>
+</resources>

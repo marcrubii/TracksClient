@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 15 (API 35) fuerza el modo "edge-to-edge" y la barra de título tapa el contenido.
+         Con esta opción las pantallas se dibujan debajo de la barra de estado y de la ActionBar, como antes. -->
+    <style name="Theme.TracksClient" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+</resources>
