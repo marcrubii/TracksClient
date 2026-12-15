@@ -48,11 +48,18 @@ appcompat, recyclerview, retrofit, converter-gson, okhttp y logging-interceptor.
 
 ## Estado
 
-- Funciona: listar, añadir, editar y eliminar canciones contra el backend; loader y pantalla de error.
-- Problemas encontrados: el backend del ejemplo responde `201` también en los `GET` y no devuelve
+- Probado en el emulador (Pixel 7, Android 15): listar, editar y eliminar canciones contra el backend,
+  validación de campos vacíos, loader, pantalla de error y "Reintentar".
+- Añadir canción implementado con `POST /tracks` (mismo flujo que editar).
+- Problemas encontrados:
+  - En Android 15 (targetSdk 35) la barra de título tapaba el contenido: se ha desactivado el modo
+    edge-to-edge forzado en `res/values-v35/themes.xml`.
+  - El backend del ejemplo responde `201` también en los `GET` y no devuelve
   cuerpo en `PUT`/`DELETE` (por eso esas llamadas son `Call<Void>`).
 - Pendiente: nada de lo pedido en la tarea.
 
 ## Capturas
 
-Ver carpeta `capturas/`.
+| Lista de canciones | Editar canción | Error sin conexión |
+|---|---|---|
+| ![](capturas/01-lista-de-tracks.png) | ![](capturas/02-editar-track.png) | ![](capturas/03-error-sin-conexion.png) |
